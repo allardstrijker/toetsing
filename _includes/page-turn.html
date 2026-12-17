@@ -1,0 +1,4 @@
+<nav class="page-turn" aria-label="Vorige en volgende pagina">
+  {% if include.previous %}<a class="button" rel="prev" href="{{ include.previous.url | relative_url }}" title="{{ include.previous.nav_label | escape }}">Vorige</a>{% else %}<span class="button" aria-disabled="true">Vorige</span>{% endif %}
+  {% if include.next %}<a class="button" rel="next" href="{{ include.next.url | relative_url }}" title="{{ include.next.nav_label | escape }}">Volgende</a>{% else %}<span class="button" aria-disabled="true">Volgende</span>{% endif %}
+</nav>

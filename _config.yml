@@ -1,0 +1,9 @@
+title: "Toetsing in het hbo"
+subtitle: "Online cursus voor docenten"
+repository: allardstrijker/toetsing
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+exclude: [README.md]
