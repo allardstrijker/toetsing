@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "3. Wat maakt een toets goed?"
-nav_label: "3. Wat maakt een toets goed?"
-permalink: "/3_toetskwaliteit.html"
-order: 4
-icon: "/assets/navigatie/prompts-toetsing.webp"
-topics: [{"href": "#les-3-1-validiteit-en-betrouwbaarheid-onderzoeken", "label": "Les 3.1 Validiteit en betrouwbaarheid onderzoeken", "icon": "/assets/navigatie/prompts-onderzoek.webp", "source": "content/3_toetskwaliteit.markdown"}, {"href": "#les-3-2-uitvoerbaarheid-en-transparantie-verbeteren", "label": "Les 3.2 Uitvoerbaarheid en transparantie verbeteren", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/3_toetskwaliteit.markdown"}, {"href": "#prestatie-en-opdracht", "label": "Prestatie en opdracht", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/3_toetskwaliteit.markdown"}, {"href": "#prestatie-indicatoren-en-feedback", "label": "Prestatie-indicatoren en feedback", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/3_toetskwaliteit.markdown"}]
----
-
-**Cursusdoel CD3.** De deelnemer analyseert een eigen toets op validiteit, betrouwbaarheid, uitvoerbaarheid en transparantie en formuleert gerichte verbeteringen. [Leerdoelen en referenties](<leerdoelen_en_referenties.html#cd3>)
+**Cursusdoel CD3.** De deelnemer analyseert een eigen toets op validiteit, betrouwbaarheid, uitvoerbaarheid en transparantie en formuleert gerichte verbeteringen. [Leerdoelen en referenties](<?pagina=leerdoelen_en_referenties#cd3>)
 
 ## Onderwerpen {#onderwerpen}
 
@@ -38,4 +28,4 @@ Maak een kwaliteitscheck met één rij per kwaliteitseis. Noteer **bestaand bewi
 2. De maatregelen pakken het beschreven risico aan zonder het beoogde niveau te veranderen.
 3. De gekozen acties zijn uitvoerbaar en bevatten een controleerbare opbrengst.
 
-Doe een korte collegiale review. Laat je collega de instructie lezen vanuit studentperspectief en de afname doorlopen vanuit beoordelaarsperspectief. Leg een resterende onzekerheid en een controlemoment vast. Gebruik hiervoor ook [Toetsing en toetsanalyse](<bronnen.html#leiden>).
+Doe een korte collegiale review. Laat je collega de instructie lezen vanuit studentperspectief en de afname doorlopen vanuit beoordelaarsperspectief. Leg een resterende onzekerheid en een controlemoment vast. Gebruik hiervoor ook [Toetsing en toetsanalyse](<?pagina=bronnen#leiden>).

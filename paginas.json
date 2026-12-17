@@ -1,0 +1,399 @@
+{
+  "repo": "toetsing",
+  "pages": [
+    {
+      "id": "startpagina",
+      "title": "Online cursus Toetsing voor docenten in het hbo",
+      "label": "Startpagina",
+      "icon": "assets/navigatie/site-banner.webp",
+      "topics": [
+        {
+          "href": "#thema-1-waarom-toetsen-we",
+          "label": "Thema 1. Waarom toetsen we?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#thema-2-van-leerresultaat-naar-leerdoel-prestatie-en-toets",
+          "label": "Thema 2. Van leerresultaat naar leerdoel, prestatie en toets",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#thema-3-wat-maakt-een-toets-goed",
+          "label": "Thema 3. Wat maakt een toets goed?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#thema-4-toetsvormen-kiezen-en-toetsen-construeren",
+          "label": "Thema 4. Toetsvormen kiezen en toetsen construeren",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#thema-5-beoordelen-van-criteria-naar-rubric-holistische-beoordeling-en-cesuur",
+          "label": "Thema 5. Beoordelen: van criteria naar rubric, holistische beoordeling en cesuur",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#thema-6-toetsprogramma-toetsdossier-en-verbeteren-van-de-praktijk",
+          "label": "Thema 6. Toetsprogramma, toetsdossier en verbeteren van de praktijk",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        }
+      ]
+    },
+    {
+      "id": "1_waarom_toetsen_we",
+      "title": "1. Waarom toetsen we?",
+      "label": "1. Waarom toetsen we?",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#les-1-1-de-functie-van-een-toetsmoment",
+          "label": "Les 1.1 De functie van een toetsmoment",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#les-1-2-feedback-omzetten-in-actie",
+          "label": "Les 1.2 Feedback omzetten in actie",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#prestatie-en-opdracht",
+          "label": "Prestatie en opdracht",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-indicatoren-en-feedback",
+          "label": "Prestatie-indicatoren en feedback",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "2_leerdoelen_en_prestaties",
+      "title": "2. Van leerresultaat naar leerdoel, prestatie en toets",
+      "label": "2. Van leerresultaat naar leerdoel, prestatie en toets",
+      "icon": "assets/navigatie/prompts-doelen.webp",
+      "topics": [
+        {
+          "href": "#les-2-1-van-breed-leerresultaat-naar-observeerbaar-leerdoel",
+          "label": "Les 2.1 Van breed leerresultaat naar observeerbaar leerdoel",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#les-2-2-bewijs-indicatoren-en-afstemming",
+          "label": "Les 2.2 Bewijs, indicatoren en afstemming",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-en-opdracht",
+          "label": "Prestatie en opdracht",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-indicatoren-en-feedback",
+          "label": "Prestatie-indicatoren en feedback",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "3_toetskwaliteit",
+      "title": "3. Wat maakt een toets goed?",
+      "label": "3. Wat maakt een toets goed?",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#les-3-1-validiteit-en-betrouwbaarheid-onderzoeken",
+          "label": "Les 3.1 Validiteit en betrouwbaarheid onderzoeken",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        },
+        {
+          "href": "#les-3-2-uitvoerbaarheid-en-transparantie-verbeteren",
+          "label": "Les 3.2 Uitvoerbaarheid en transparantie verbeteren",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#prestatie-en-opdracht",
+          "label": "Prestatie en opdracht",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-indicatoren-en-feedback",
+          "label": "Prestatie-indicatoren en feedback",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "4_toetsvormen",
+      "title": "4. Toetsvormen kiezen en toetsen construeren",
+      "label": "4. Toetsvormen kiezen en toetsen construeren",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#les-4-1-een-toetsvorm-kiezen-op-basis-van-bewijs",
+          "label": "Les 4.1 Een toetsvorm kiezen op basis van bewijs",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#les-4-2-van-toetsmatrijs-naar-opgave",
+          "label": "Les 4.2 Van toetsmatrijs naar opgave",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#prestatie-en-opdracht",
+          "label": "Prestatie en opdracht",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-indicatoren-en-feedback",
+          "label": "Prestatie-indicatoren en feedback",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "4_1_cgi",
+      "title": "Criteriumgericht interview (CGI)",
+      "label": "Criteriumgericht interview (CGI)",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#les-4-3-een-criteriumgericht-interview-voorbereiden",
+          "label": "Les 4.3 Een criteriumgericht interview voorbereiden",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#opdracht-en-feedback",
+          "label": "Opdracht en feedback",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#uitwerking-van-de-toetsvorm",
+          "label": "Uitwerking van de toetsvorm",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "4_2_kennistoets",
+      "title": "Kennistoets",
+      "label": "Kennistoets",
+      "icon": "assets/navigatie/prompts-basiskennis.webp",
+      "topics": [
+        {
+          "href": "#les-4-4-een-kennistoets-construeren",
+          "label": "Les 4.4 Een kennistoets construeren",
+          "icon": "assets/navigatie/prompts-basiskennis.webp"
+        },
+        {
+          "href": "#opdracht-en-feedback",
+          "label": "Opdracht en feedback",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#uitwerking-van-de-toetsvorm",
+          "label": "Uitwerking van de toetsvorm",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "4_3_casustoets",
+      "title": "Casustoets",
+      "label": "Casustoets",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#les-4-5-een-casustoets-ontwikkelen",
+          "label": "Les 4.5 Een casustoets ontwikkelen",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#opdracht-en-feedback",
+          "label": "Opdracht en feedback",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#uitwerking-van-de-toetsvorm",
+          "label": "Uitwerking van de toetsvorm",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "5_beoordelen",
+      "title": "5. Beoordelen: van criteria naar rubric, holistische beoordeling en cesuur",
+      "label": "5. Beoordelen: van criteria naar rubric, holistische beoordeling en cesuur",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#les-5-1-beoordelingscriteria-en-beoordelingsmodel",
+          "label": "Les 5.1 Beoordelingscriteria en beoordelingsmodel",
+          "icon": "assets/navigatie/prompts-les.webp"
+        },
+        {
+          "href": "#les-5-2-cesuur-en-kalibratie-onderbouwen",
+          "label": "Les 5.2 Cesuur en kalibratie onderbouwen",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#prestatie-en-opdracht",
+          "label": "Prestatie en opdracht",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-indicatoren-en-feedback",
+          "label": "Prestatie-indicatoren en feedback",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "6_toetsprogramma_en_toetsdossier",
+      "title": "6. Toetsprogramma, toetsdossier en verbeteren van de praktijk",
+      "label": "6. Toetsprogramma, toetsdossier en verbeteren van de praktijk",
+      "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp",
+      "topics": [
+        {
+          "href": "#les-6-1-een-toets-in-een-samenhangend-toetsprogramma",
+          "label": "Les 6.1 Eén toets in een samenhangend toetsprogramma",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#les-6-2-van-toetsdossier-naar-verbetering",
+          "label": "Les 6.2 Van toetsdossier naar verbetering",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#prestatie-en-opdracht",
+          "label": "Prestatie en opdracht",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#prestatie-indicatoren-en-feedback",
+          "label": "Prestatie-indicatoren en feedback",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        }
+      ]
+    },
+    {
+      "id": "leerdoelen_en_referenties",
+      "title": "Leerdoelen en referenties",
+      "label": "Leerdoelen en referenties",
+      "icon": "assets/navigatie/prompts-onderzoek.webp",
+      "topics": [
+        {
+          "href": "#cd1",
+          "label": "1. Waarom toetsen we?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#cd2",
+          "label": "2. Van leerresultaat naar leerdoel, prestatie en toets",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#cd3",
+          "label": "3. Wat maakt een toets goed?",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#cd4",
+          "label": "4. Toetsvormen kiezen en toetsen construeren",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#cd5",
+          "label": "5. Beoordelen: van criteria naar rubric, holistische beoordeling en cesuur",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#cd6",
+          "label": "6. Toetsprogramma, toetsdossier en verbeteren van de praktijk",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        }
+      ]
+    },
+    {
+      "id": "toetsplan",
+      "title": "Toetsplan van de cursus",
+      "label": "Toetsplan",
+      "icon": "assets/navigatie/prompts-toetsing.webp",
+      "topics": [
+        {
+          "href": "#eindproduct",
+          "label": "Eindproduct",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#formatieve-route",
+          "label": "Formatieve route",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#inleverinstructie",
+          "label": "Inleverinstructie",
+          "icon": "assets/navigatie/prompts-voorbeeld.webp"
+        },
+        {
+          "href": "#beoordelingskader",
+          "label": "Beoordelingskader",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#werkwijze-voor-de-beoordelaar",
+          "label": "Werkwijze voor de beoordelaar",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "bronnen",
+      "title": "Bronnen",
+      "label": "Bronnen",
+      "icon": "assets/navigatie/prompts-onderzoek.webp",
+      "topics": [
+        {
+          "href": "#slo",
+          "label": "Formatief evalueren",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#biggs",
+          "label": "Constructive alignment",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#miller",
+          "label": "Niveau van beroepshandelen",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#leiden",
+          "label": "Toetsconstructie en toetsanalyse",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#brookhart",
+          "label": "Beschrijvende rubrics",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#protocol",
+          "label": "Toetskwaliteit en verantwoording in het hbo",
+          "icon": "assets/navigatie/prompts-ethiek.webp"
+        },
+        {
+          "href": "#npuls",
+          "label": "AI en toetsing",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        },
+        {
+          "href": "#herkomst-van-de-cursus",
+          "label": "Herkomst van de cursus",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    }
+  ]
+}

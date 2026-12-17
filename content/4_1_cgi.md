@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "Criteriumgericht interview (CGI)"
-nav_label: "Criteriumgericht interview (CGI)"
-permalink: "/4_1_cgi.html"
-order: 6
-icon: "/assets/navigatie/prompts-toetsing.webp"
-topics: [{"href": "#les-4-3-een-criteriumgericht-interview-voorbereiden", "label": "Les 4.3 Een criteriumgericht interview voorbereiden", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_1_cgi.markdown"}, {"href": "#opdracht-en-feedback", "label": "Opdracht en feedback", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_1_cgi.markdown"}, {"href": "#uitwerking-van-de-toetsvorm", "label": "Uitwerking van de toetsvorm", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_1_cgi.markdown"}]
----
-
-[Terug naar thema 4](<4_toetsvormen.html>)
+[Terug naar thema 4](<?pagina=4_toetsvormen>)
 
 ## Les 4.3 Een criteriumgericht interview voorbereiden {#les-4-3-een-criteriumgericht-interview-voorbereiden}
 

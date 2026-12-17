@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "6. Toetsprogramma, toetsdossier en verbeteren van de praktijk"
-nav_label: "6. Toetsprogramma, toetsdossier en verbeteren van de praktijk"
-permalink: "/6_toetsprogramma_en_toetsdossier.html"
-order: 10
-icon: "/assets/navigatie/prompts-curriculumontwikkeling.webp"
-topics: [{"href": "#les-6-1-een-toets-in-een-samenhangend-toetsprogramma", "label": "Les 6.1 Eén toets in een samenhangend toetsprogramma", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/6_toetsprogramma_en_toetsdossier.markdown"}, {"href": "#les-6-2-van-toetsdossier-naar-verbetering", "label": "Les 6.2 Van toetsdossier naar verbetering", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/6_toetsprogramma_en_toetsdossier.markdown"}, {"href": "#prestatie-en-opdracht", "label": "Prestatie en opdracht", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/6_toetsprogramma_en_toetsdossier.markdown"}, {"href": "#prestatie-indicatoren-en-feedback", "label": "Prestatie-indicatoren en feedback", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/6_toetsprogramma_en_toetsdossier.markdown"}]
----
-
-**Cursusdoel CD6.** De deelnemer organiseert formatieve en summatieve toetsing in samenhang en stelt een bruikbaar toetsdossier met een onderbouwde verbeteractie op. [Leerdoelen en referenties](<leerdoelen_en_referenties.html#cd6>)
+**Cursusdoel CD6.** De deelnemer organiseert formatieve en summatieve toetsing in samenhang en stelt een bruikbaar toetsdossier met een onderbouwde verbeteractie op. [Leerdoelen en referenties](<?pagina=leerdoelen_en_referenties#cd6>)
 
 ## Onderwerpen {#onderwerpen}
 
@@ -26,7 +16,7 @@ Een toetsprogramma maakt zichtbaar waar doelen in de tijd terugkomen en hoe bewi
 
 **Lesdoel LD6.2.** De deelnemer stelt een navolgbaar toetsdossier samen en formuleert op basis van een evaluatiesignaal een verbeteractie met eigenaar en controlemoment.
 
-Het dossier maakt de keuzes en uitvoering van een toets voor collega’s controleerbaar. Gebruik één versie per afnameronde en maak onderscheid tussen documenten voor studenten en stukken die alleen beoordelaars mogen inzien. Verzamel na afname studentvragen, observaties van beoordelaars, afwijkingen in uitvoering en zo mogelijk een toetsanalyse. Een lage score op een vraag kan meerdere oorzaken hebben. Bekijk de vraag, het scoringsvoorschrift en de antwoorden vóór je conclusies trekt. Zie het [hbo protocol voor verbeteren en verantwoorden van afstuderen](<bronnen.html#protocol>) als inspiratie voor traceerbaarheid.
+Het dossier maakt de keuzes en uitvoering van een toets voor collega’s controleerbaar. Gebruik één versie per afnameronde en maak onderscheid tussen documenten voor studenten en stukken die alleen beoordelaars mogen inzien. Verzamel na afname studentvragen, observaties van beoordelaars, afwijkingen in uitvoering en zo mogelijk een toetsanalyse. Een lage score op een vraag kan meerdere oorzaken hebben. Bekijk de vraag, het scoringsvoorschrift en de antwoorden vóór je conclusies trekt. Zie het [hbo protocol voor verbeteren en verantwoorden van afstuderen](<?pagina=bronnen#protocol>) als inspiratie voor traceerbaarheid.
 
 ## Prestatie en opdracht {#prestatie-en-opdracht}
 
@@ -39,4 +29,4 @@ Lever een compact toetsdossier op met leerdoelen, prestatie, indicatoren, toetsv
 3. Een collega kan de toets met de instructies afnemen en beoordelen.
 4. De verbeteractie volgt uit een concreet signaal en is toetsbaar bij een volgende uitvoering.
 
-Gebruik het [toetsplan van de cursus](<toetsplan.html>) en laat vóór inlevering één collega het dossier doorlopen. Vraag welke beslissing die collega zonder extra mondelinge informatie zou kunnen nemen en waar nog uitleg nodig is.
+Gebruik het [toetsplan van de cursus](<?pagina=toetsplan>) en laat vóór inlevering één collega het dossier doorlopen. Vraag welke beslissing die collega zonder extra mondelinge informatie zou kunnen nemen en waar nog uitleg nodig is.

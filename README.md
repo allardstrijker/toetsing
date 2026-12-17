@@ -1,5 +1,5 @@
 # Toetsing in het hbo
 
-Bewerk de cursuspagina’s als Markdown in de map `content`. Via een icoon op de site open je het bijbehorende bestand in GitHub Dev. De instellingen boven aan elk bestand bepalen de paginatitel, publicatielink, leesvolgorde en het blok met onderwerpen.
+Elke pagina staat als Markdown in `content/`. Bewerk het bijbehorende bestand om de tekst te wijzigen. Het bestand `paginas.json` bepaalt de volgorde, titels, afbeeldingen en inhoudsopgaven. Gebruik voor een nieuwe pagina een unieke bestandsnaam en neem die zonder extensie op als `id`. Verwijs met `?pagina=naam` of `?pagina=naam#onderwerp`. Koppen kunnen een anker krijgen met `## Onderwerp {#onderwerp}`.
 
-GitHub Pages gebruikt Jekyll om wijzigingen op `main` te publiceren. De gedeelde opmaak staat in `_layouts/course.html` en `style.css`. De zoekindex wordt tijdens de publicatie opgebouwd uit de Markdownpagina’s.
+De enige lezer is `index.html`. Die gebruikt lokaal opgeslagen Marked en DOMPurify. Bekijk de website lokaal met `python -m http.server`. GitHub Pages gebruikt `404.markdown` om oude adressen door te sturen.

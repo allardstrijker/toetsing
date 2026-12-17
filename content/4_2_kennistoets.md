@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "Kennistoets"
-nav_label: "Kennistoets"
-permalink: "/4_2_kennistoets.html"
-order: 7
-icon: "/assets/navigatie/prompts-basiskennis.webp"
-topics: [{"href": "#les-4-4-een-kennistoets-construeren", "label": "Les 4.4 Een kennistoets construeren", "icon": "/assets/navigatie/prompts-basiskennis.webp", "source": "content/4_2_kennistoets.markdown"}, {"href": "#opdracht-en-feedback", "label": "Opdracht en feedback", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_2_kennistoets.markdown"}, {"href": "#uitwerking-van-de-toetsvorm", "label": "Uitwerking van de toetsvorm", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_2_kennistoets.markdown"}]
----
-
-[Terug naar thema 4](<4_toetsvormen.html>)
+[Terug naar thema 4](<?pagina=4_toetsvormen>)
 
 ## Les 4.4 Een kennistoets construeren {#les-4-4-een-kennistoets-construeren}
 
@@ -20,7 +10,7 @@ Laat het leerdoel bepalen wat een vraag vraagt. Een definitievraag geeft bewijs 
 
 ## Opdracht en feedback {#opdracht-en-feedback}
 
-Schrijf minimaal één gesloten en één open vraag. Noteer per vraag de doelcode, het niveau, het juiste antwoord of de antwoordelementen en de punten. Laat een collega de vragen zonder antwoordmodel maken en de scoringsregels daarna toepassen. Onderzoek na een echte afname opvallende items in samenhang met het doel, de formulering en de antwoorden. Zie [Toetsing en toetsanalyse](<bronnen.html#leiden>).
+Schrijf minimaal één gesloten en één open vraag. Noteer per vraag de doelcode, het niveau, het juiste antwoord of de antwoordelementen en de punten. Laat een collega de vragen zonder antwoordmodel maken en de scoringsregels daarna toepassen. Onderzoek na een echte afname opvallende items in samenhang met het doel, de formulering en de antwoorden. Zie [Toetsing en toetsanalyse](<?pagina=bronnen#leiden>).
 
 ## Uitwerking van de toetsvorm {#uitwerking-van-de-toetsvorm}
 

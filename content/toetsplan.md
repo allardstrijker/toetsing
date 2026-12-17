@@ -1,13 +1,3 @@
----
-layout: "course"
-title: "Toetsplan van de cursus"
-nav_label: "Toetsplan"
-permalink: "/toetsplan.html"
-order: 12
-icon: "/assets/navigatie/prompts-toetsing.webp"
-topics: [{"href": "#eindproduct", "label": "Eindproduct", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/toetsplan.markdown"}, {"href": "#formatieve-route", "label": "Formatieve route", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/toetsplan.markdown"}, {"href": "#inleverinstructie", "label": "Inleverinstructie", "icon": "/assets/navigatie/prompts-voorbeeld.webp", "source": "content/toetsplan.markdown"}, {"href": "#beoordelingskader", "label": "Beoordelingskader", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/toetsplan.markdown"}, {"href": "#werkwijze-voor-de-beoordelaar", "label": "Werkwijze voor de beoordelaar", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/toetsplan.markdown"}]
----
-
 ## Eindproduct {#eindproduct}
 
 Je levert een samenhangend toetsdossier op voor één eigen vak, module of minor in het hbo. Het dossier maakt zichtbaar wat studenten moeten kunnen, welk bewijs daarvoor nodig is, hoe je tot een beoordeling komt en wat je wilt verbeteren na uitvoering.

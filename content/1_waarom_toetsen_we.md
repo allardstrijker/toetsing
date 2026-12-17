@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "1. Waarom toetsen we?"
-nav_label: "1. Waarom toetsen we?"
-permalink: "/1_waarom_toetsen_we.html"
-order: 2
-icon: "/assets/navigatie/prompts-toetsing.webp"
-topics: [{"href": "#les-1-1-de-functie-van-een-toetsmoment", "label": "Les 1.1 De functie van een toetsmoment", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/1_waarom_toetsen_we.markdown"}, {"href": "#les-1-2-feedback-omzetten-in-actie", "label": "Les 1.2 Feedback omzetten in actie", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/1_waarom_toetsen_we.markdown"}, {"href": "#prestatie-en-opdracht", "label": "Prestatie en opdracht", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/1_waarom_toetsen_we.markdown"}, {"href": "#prestatie-indicatoren-en-feedback", "label": "Prestatie-indicatoren en feedback", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/1_waarom_toetsen_we.markdown"}]
----
-
-**Cursusdoel CD1.** De deelnemer legt functies van toetsing uit, onderscheidt formatieve en summatieve toepassingen en analyseert het gebruik van bewijs in de eigen onderwijspraktijk. [Leerdoelen en referenties](<leerdoelen_en_referenties.html#cd1>)
+**Cursusdoel CD1.** De deelnemer legt functies van toetsing uit, onderscheidt formatieve en summatieve toepassingen en analyseert het gebruik van bewijs in de eigen onderwijspraktijk. [Leerdoelen en referenties](<?pagina=leerdoelen_en_referenties#cd1>)
 
 ## Onderwerpen {#onderwerpen}
 
@@ -26,7 +16,7 @@ In Verpleegkunde kan hetzelfde observatieformulier helpen bij oefenen in een ski
 
 **Lesdoel LD1.2.** De deelnemer werkt één formatief moment uit met verwachtingen, zichtbaar bewijs, feedback en een haalbare vervolghandeling voor de student.
 
-Een formatieve cyclus begint met verduidelijken wat goed werk is. Daarna verzamel en interpreteer je reacties, bespreek je de uitkomst en kiest de student een vervolgactie. Een commentaar op een eindproduct biedt weinig ruimte om te handelen als de student die aanpak pas bij een volgende cursus kan oefenen. Plan daarom tijd voor verbetering en kijk terug of de actie heeft geholpen. Zie [SLO over formatief evalueren](<bronnen.html#slo>).
+Een formatieve cyclus begint met verduidelijken wat goed werk is. Daarna verzamel en interpreteer je reacties, bespreek je de uitkomst en kiest de student een vervolgactie. Een commentaar op een eindproduct biedt weinig ruimte om te handelen als de student die aanpak pas bij een volgende cursus kan oefenen. Plan daarom tijd voor verbetering en kijk terug of de actie heeft geholpen. Zie [SLO over formatief evalueren](<?pagina=bronnen#slo>).
 
 **Doorlopend voorbeeld Facility Management.** Studenten adviseren over wachttijden bij een servicedesk. Ze geven halverwege feedback op elkaars voorlopige analyse. De student verbetert daarna de onderbouwing met twee waarnemingen. Het definitieve advies en een individuele toelichting vormen later het summatieve bewijs.
 

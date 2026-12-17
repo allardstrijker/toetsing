@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "2. Van leerresultaat naar leerdoel, prestatie en toets"
-nav_label: "2. Van leerresultaat naar leerdoel, prestatie en toets"
-permalink: "/2_leerdoelen_en_prestaties.html"
-order: 3
-icon: "/assets/navigatie/prompts-doelen.webp"
-topics: [{"href": "#les-2-1-van-breed-leerresultaat-naar-observeerbaar-leerdoel", "label": "Les 2.1 Van breed leerresultaat naar observeerbaar leerdoel", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/2_leerdoelen_en_prestaties.markdown"}, {"href": "#les-2-2-bewijs-indicatoren-en-afstemming", "label": "Les 2.2 Bewijs, indicatoren en afstemming", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/2_leerdoelen_en_prestaties.markdown"}, {"href": "#prestatie-en-opdracht", "label": "Prestatie en opdracht", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/2_leerdoelen_en_prestaties.markdown"}, {"href": "#prestatie-indicatoren-en-feedback", "label": "Prestatie-indicatoren en feedback", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/2_leerdoelen_en_prestaties.markdown"}]
----
-
-**Cursusdoel CD2.** De deelnemer vertaalt een leerresultaat naar observeerbare leerdoelen, een centrale prestatie en prestatie-indicatoren en stemt leeractiviteiten en toetsing daarop af. [Leerdoelen en referenties](<leerdoelen_en_referenties.html#cd2>)
+**Cursusdoel CD2.** De deelnemer vertaalt een leerresultaat naar observeerbare leerdoelen, een centrale prestatie en prestatie-indicatoren en stemt leeractiviteiten en toetsing daarop af. [Leerdoelen en referenties](<?pagina=leerdoelen_en_referenties#cd2>)
 
 ## Onderwerpen {#onderwerpen}
 
@@ -28,7 +18,7 @@ Een leerresultaat beschrijft wat de opleiding of een groter onderdeel beoogt. Ee
 
 De **prestatie** is wat de student doet of maakt om het doel zichtbaar te maken, zoals een advies met een individuele verdediging. Een **prestatie-indicator** benoemt waaraan kwaliteit in het product of handelen herkenbaar is. In het voorbeeld herleidt de student piekmomenten uit de wachttijdgegevens, vergelijkt twee oplossingen op haalbaarheid en licht toe welke beperking de conclusie beïnvloedt.
 
-Bij *constructive alignment* geef je studenten gelegenheid om tijdens het onderwijs te oefenen met het handelen dat later wordt getoetst. De studenten analyseren eerst een oefendossier, gebruiken feedback op hun redenering en passen dezelfde analysemethode daarna toe in een vergelijkbare nieuwe situatie. Een combinatie van uitlegvragen en beschrijvende definities geeft onvoldoende bewijs voor het ontwerpen van een advies. Zie [Biggs over constructive alignment](<bronnen.html#biggs>).
+Bij *constructive alignment* geef je studenten gelegenheid om tijdens het onderwijs te oefenen met het handelen dat later wordt getoetst. De studenten analyseren eerst een oefendossier, gebruiken feedback op hun redenering en passen dezelfde analysemethode daarna toe in een vergelijkbare nieuwe situatie. Een combinatie van uitlegvragen en beschrijvende definities geeft onvoldoende bewijs voor het ontwerpen van een advies. Zie [Biggs over constructive alignment](<?pagina=bronnen#biggs>).
 
 ## Prestatie en opdracht {#prestatie-en-opdracht}
 

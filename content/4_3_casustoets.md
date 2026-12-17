@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "Casustoets"
-nav_label: "Casustoets"
-permalink: "/4_3_casustoets.html"
-order: 8
-icon: "/assets/navigatie/prompts-toetsing.webp"
-topics: [{"href": "#les-4-5-een-casustoets-ontwikkelen", "label": "Les 4.5 Een casustoets ontwikkelen", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/4_3_casustoets.markdown"}, {"href": "#opdracht-en-feedback", "label": "Opdracht en feedback", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_3_casustoets.markdown"}, {"href": "#uitwerking-van-de-toetsvorm", "label": "Uitwerking van de toetsvorm", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/4_3_casustoets.markdown"}]
----
-
-[Terug naar thema 4](<4_toetsvormen.html>)
+[Terug naar thema 4](<?pagina=4_toetsvormen>)
 
 ## Les 4.5 Een casustoets ontwikkelen {#les-4-5-een-casustoets-ontwikkelen}
 
@@ -105,4 +95,4 @@ Let op:
 - Gebruik geen persoonsgegevens of herleidbare data in AI-tools.
 - Beoordeel de kwaliteit van gegenereerde casussen of feedback altijd zelf.
 
-Het aanvullende materiaal over de kennistoets is beschikbaar op de pagina [Kennistoets](<4_2_kennistoets.html>).
+Het aanvullende materiaal over de kennistoets is beschikbaar op de pagina [Kennistoets](<?pagina=4_2_kennistoets>).

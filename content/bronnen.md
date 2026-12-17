@@ -1,13 +1,3 @@
----
-layout: "course"
-title: "Bronnen"
-nav_label: "Bronnen"
-permalink: "/bronnen.html"
-order: 13
-icon: "/assets/navigatie/prompts-onderzoek.webp"
-topics: [{"href": "#slo", "label": "Formatief evalueren", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}, {"href": "#biggs", "label": "Constructive alignment", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}, {"href": "#miller", "label": "Niveau van beroepshandelen", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}, {"href": "#leiden", "label": "Toetsconstructie en toetsanalyse", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}, {"href": "#brookhart", "label": "Beschrijvende rubrics", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}, {"href": "#protocol", "label": "Toetskwaliteit en verantwoording in het hbo", "icon": "/assets/navigatie/prompts-ethiek.webp", "source": "content/bronnen.markdown"}, {"href": "#npuls", "label": "AI en toetsing", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}, {"href": "#herkomst-van-de-cursus", "label": "Herkomst van de cursus", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/bronnen.markdown"}]
----
-
 ## Formatief evalueren {#slo}
 
 SLO. (2019). [Formatief evalueren in je lessen](<https://www.slo.nl/publish/pages/13914/zelfscan_formatief_evalueren_in_je_lessen.pdf>). Zelfscan voor het verduidelijken van verwachtingen, verzamelen en interpreteren van reacties, terugkoppelen en vervolgacties.

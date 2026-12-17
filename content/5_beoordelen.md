@@ -1,14 +1,4 @@
----
-layout: "course"
-title: "5. Beoordelen: van criteria naar rubric, holistische beoordeling en cesuur"
-nav_label: "5. Beoordelen: van criteria naar rubric, holistische beoordeling en cesuur"
-permalink: "/5_beoordelen.html"
-order: 9
-icon: "/assets/navigatie/prompts-toetsing.webp"
-topics: [{"href": "#les-5-1-beoordelingscriteria-en-beoordelingsmodel", "label": "Les 5.1 Beoordelingscriteria en beoordelingsmodel", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/5_beoordelen.markdown"}, {"href": "#les-5-2-cesuur-en-kalibratie-onderbouwen", "label": "Les 5.2 Cesuur en kalibratie onderbouwen", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/5_beoordelen.markdown"}, {"href": "#prestatie-en-opdracht", "label": "Prestatie en opdracht", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/5_beoordelen.markdown"}, {"href": "#prestatie-indicatoren-en-feedback", "label": "Prestatie-indicatoren en feedback", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/5_beoordelen.markdown"}]
----
-
-**Cursusdoel CD5.** De deelnemer formuleert beoordelingscriteria, bouwt een rubric of holistisch kader en onderbouwt een cesuur en beoordelingsafspraken. [Leerdoelen en referenties](<leerdoelen_en_referenties.html#cd5>)
+**Cursusdoel CD5.** De deelnemer formuleert beoordelingscriteria, bouwt een rubric of holistisch kader en onderbouwt een cesuur en beoordelingsafspraken. [Leerdoelen en referenties](<?pagina=leerdoelen_en_referenties#cd5>)
 
 ## Onderwerpen {#onderwerpen}
 
@@ -39,4 +29,4 @@ Maak een beoordelingsmodel met criteria en kwaliteitsankers, een voorstel voor d
 3. Het voorstel voor de cesuur is gekoppeld aan de minimumprestatie en aan de geldende afspraken in de opleiding.
 4. De feedback geeft de student een concrete volgende stap.
 
-Bewaar het vastgestelde model, de voorbeeldbeoordelingen en de aangepaste instructie in je dossier. Voor ontwerpkeuzes bij rubrics zie [Brookhart en Chen](<bronnen.html#brookhart>).
+Bewaar het vastgestelde model, de voorbeeldbeoordelingen en de aangepaste instructie in je dossier. Voor ontwerpkeuzes bij rubrics zie [Brookhart en Chen](<?pagina=bronnen#brookhart>).
